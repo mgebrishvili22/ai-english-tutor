@@ -1,0 +1,10 @@
+{
+  "name": "AI English Tutor",
+  "description": "Voice-first AI English tutor for Georgian speakers — Gemini-powered conversation, pronunciation feedback, and a structured curriculum.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
